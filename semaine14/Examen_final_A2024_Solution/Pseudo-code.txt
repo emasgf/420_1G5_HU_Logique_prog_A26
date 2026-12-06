@@ -1,0 +1,27 @@
+Référence : Tirée de la solution d'un étudiant en logique de prog A24 Barrou Oumar Tomota
+==========================================================================================
+
+Initialisation des variables : 
+- Initialiser une liste planetes_habitables pour stocker les planètes habitables
+- Initialiser une variable temperature_max à -1 pour suivre la température la plus 
+élevée parmi les planètes habitables
+- Initialiser une variable planete_avec_max_temp à une chaîne vide pour stocker le nom de la planète avec la température la plus élevée
+
+Traitement des planètes : 
+Pour chaque planète dans la liste planetes
+    Si la planète n'est pas habitée (planète[1] == False) et que la température est entre 12 et 22 degrés (12 <= planète[2] <= 22)
+        Ajouter le nom de la planète (planète[0]) à la liste planetes_habitables
+        
+        Si la température de cette planète (planète[2]) est plus élevée que temperature_max:
+            Mettre à jour temperature_max avec la température de la planète
+            Mettre à jour planete_avec_max_temp avec le nom de la planète
+
+Si la liste planetes_habitables est vide :
+    Afficher "Aucune planète habitable trouvée."
+Sinon 
+    Afficher "Voici les planètes potentiellement habitables :"
+    
+    Pour chaque planète dans planetes_habitables:
+        Afficher le nom de la planète
+    
+    Afficher "On vous suggère la planète", planete_avec_max_temp, "où il fait bon vivre à une température moyenne de", temperature_max, "degrés."

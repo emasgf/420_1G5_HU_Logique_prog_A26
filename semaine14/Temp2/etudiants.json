@@ -1,0 +1,14 @@
+{
+    "etudiants": [
+        {
+            "nom": "Ahmed",
+            "age": 20,
+            "moyenne": 15.5
+        },
+        {
+            "nom": "Fatima",
+            "age": 21,
+            "moyenne": 17
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+Bienvenue dans l'application de gestion d'échange de cadeaux!
+
+Combien de participations voulez-vous ajouter à l'échange de cadeaux ? 2
+Ajout du participant 1/2
+Veuillez entrer le prénom du participant : Louis
+Entrez les cadeaux que le participant souhaite offrir. 
+Si vous voulez arrêter l'ajout de cadeaux, appuyez sur 'Entrée' sans rien écrire.
+Veuillez entrer un cadeau à offrir : stylo
+Veuillez entrer un autre cadeau à offrir : carnet
+Veuillez entrer un autre cadeau à offrir : 
+Veuillez entrer la date à laquelle les cadeaux peuvent être déballés (format JJ-MM-AA HH:MM): 25-12-24 10:00
+Ajout du participant 2/2
+Veuillez entrer le prénom du participant : Elena
+Entrez les cadeaux que le participant souhaite offrir. 
+Si vous voulez arrêter l'ajout de cadeaux, appuyez sur 'Entrée' sans rien écrire.
+Veuillez entrer un cadeau à offrir : Chocolat
+Veuillez entrer un autre cadeau à offrir : Livre
+Veuillez entrer un autre cadeau à offrir : 
+Veuillez entrer la date à laquelle les cadeaux peuvent être déballés (format JJ-MM-AA HH:MM): 01-11-24 15:00
+Voici la liste des participations : 
+Participant : Rabia
+	Cadeaux : bas, tasse, livre
+	Date de déballage : lun. 20 nov. 2023 à partir de 21:00
+Participant : Franck
+	Cadeaux : certificat, casquette
+	Date de déballage : sam. 23 déc. 2023 à partir de 11:30
+Participant : Camilla
+	Cadeaux : chocolats, orange, charbon
+	Date de déballage : jeu. 23 nov. 2023 à partir de 10:45
+Participant : Louis
+	Cadeaux : stylo, carnet
+	Date de déballage : mer. 25 déc. 2024 à partir de 10:00
+Participant : Elena
+	Cadeaux : Chocolat, Livre
+	Date de déballage : ven. 01 nov. 2024 à partir de 15:00
+Échange de cadeaux aléatoire (la pige) :
+Rabia s'est fait offrir les cadeaux de Franck : ['certificat', 'casquette']
+Franck s'est fait offrir les cadeaux de Rabia : ['bas', 'tasse', 'livre']
+Camilla s'est fait offrir les cadeaux de Louis, mais ne peut pas encore les déballer :(.
+Louis s'est fait offrir les cadeaux de Elena : ['Chocolat', 'Livre']
+Elena s'est fait offrir les cadeaux de Camilla : ['chocolats', 'orange', 'charbon']
